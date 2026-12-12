@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mridu — Computer Science &amp; AI undergraduate at IIIT Bhopal, Incoming Software Engineering Intern at LinkedIn (Summer 2027), AI/ML &amp; Agentic Systems Builder." />
+  <title>Mridu - portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Paper Texture Backdrop -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="watercolor wash-burgundy"></div>
+    <div class="watercolor wash-cream"></div>
+    <div class="notebook-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-shell" aria-label="Primary Navigation">
+      <a href="#hero" class="brand" aria-label="Mridu Home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Mridu</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle daylight and candlelight theme" title="Switch between Daylight Paper and Cozy Candlelight">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <a href="#education" class="mobile-link">Education</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#achievements" class="mobile-link">Achievements</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal visible">
+          <div class="hero-id-row">
+            <span class="hero-monogram">MRIDU</span>
+            <span class="id-divider" aria-hidden="true">·</span>
+            <span class="hero-affiliation">B.Tech CSE (AI) · IIIT Bhopal</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="accent-italic">Mridu</span> —<br />
+            Building intelligent systems and thoughtful software.
+          </h1>
+
+          <div class="hero-intro">
+            <p>
+              I’m a Computer Science and Engineering undergraduate specializing in Artificial Intelligence at <strong>IIIT Bhopal</strong>, with a CGPA of <strong>9.44/10</strong>.
+            </p>
+            <p>
+              I enjoy solving problems, building software, and exploring how intelligent systems can make technology more useful. My interests span software engineering, algorithms, AI/ML, and agentic systems.
+            </p>
+            <p>
+              From designing multi-agent AI workflows and retrieval pipelines to building full-stack applications, I enjoy turning complex ideas into practical engineering solutions.
+            </p>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="Mridu_Resume.pdf" download="Mridu_Resume.pdf" class="btn btn-outline">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social and coding profiles">
+            <a href="https://www.linkedin.com/in/mridu-96119a328/" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn <span>↗</span></a>
+            <a href="https://github.com/Mridu20" target="_blank" rel="noopener noreferrer" class="social-chip">GitHub <span>↗</span></a>
+            <a href="https://leetcode.com/u/mridu_20/" target="_blank" rel="noopener noreferrer" class="social-chip">LeetCode <span>↗</span></a>
+            <a href="https://codeforces.com/profile/Mridu_2022" target="_blank" rel="noopener noreferrer" class="social-chip">Codeforces <span>↗</span></a>
+            <a href="https://www.codechef.com/users/mridu20" target="_blank" rel="noopener noreferrer" class="social-chip">CodeChef <span>↗</span></a>
+          </div>
+        </div>
+
+        <!-- Ex Libris Bookplate Folio: 2x2 Quick Highlights + Interests -->
+        <aside class="hero-panel reveal visible" style="--delay: 100ms" aria-label="Quick Highlights and Interests">
+          <div class="ribbon-bookmark" aria-hidden="true"></div>
+          <div class="bookplate-frame">
+            <div class="panel-header">
+              <span class="mono-label">EX LIBRIS · QUICK HIGHLIGHTS</span>
+              <span class="badge-live">EDITION ’28</span>
+            </div>
+
+            <div class="highlight-internship">
+              <div>
+                <span class="highlight-kicker">Upcoming Internship</span>
+                <p class="internship-role">Incoming Software Engineering Intern · <strong>LinkedIn</strong></p>
+              </div>
+              <span class="announcement-term">Summer 2027</span>
+            </div>
+
+            <!-- 2x2 Grid in exact requested order -->
+            <div class="highlights-grid">
+              <div class="highlight-item">
+                <span class="highlight-kicker">Academic Excellence</span>
+                <span class="highlight-val">9.44</span>
+                <span class="highlight-sub">CGPA / 10.0</span>
+                <span class="highlight-meta">IIIT Bhopal</span>
+              </div>
+
+              <div class="highlight-item">
+                <span class="highlight-kicker">Hackathon Achievement</span>
+                <span class="highlight-val">2×</span>
+                <span class="highlight-sub">First Runner-Up</span>
+                <span class="highlight-meta">Smart India Hackathon Internal Round · 2024 &amp; 2026</span>
+              </div>
+
+              <div class="highlight-item">
+                <span class="highlight-kicker">Mentorship</span>
+                <span class="highlight-val highlight-val-text">CoachIn ’26</span>
+                <span class="highlight-sub">Mentee</span>
+                <span class="highlight-meta">LinkedIn</span>
+              </div>
+
+              <div class="highlight-item">
+                <span class="highlight-kicker">Competitive Programming</span>
+                <span class="highlight-val">1907</span>
+                <span class="highlight-sub">LeetCode Knight</span>
+                <span class="highlight-meta">Top 4.5% Globally</span>
+              </div>
+            </div>
+
+            <div class="panel-divider"></div>
+
+            <div class="panel-focus">
+              <span class="mono-label">INTERESTS</span>
+              <div class="focus-tags">
+                <span>Multi-Agent Systems</span>
+                <span>Retrieval-Augmented Generation</span>
+                <span>AI/ML</span>
+                <span>Software Engineering</span>
+                <span>Data Structures &amp; Algorithms</span>
+                <span>Full-Stack Development</span>
+                <span>Backend Engineering</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Academic <em>Foundation</em></h2>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-top">
+            <div>
+              <h3 class="edu-school">Indian Institute of Information Technology (IIIT), Bhopal</h3>
+              <p class="edu-degree">Bachelor of Technology in Computer Science and Engineering (Artificial Intelligence)</p>
+            </div>
+            <div class="edu-meta">
+              <span class="mono-pill">September 2024 – May 2028</span>
+              <span class="gpa-pill">CGPA: 9.44 / 10.0</span>
+            </div>
+          </div>
+
+          <div class="coursework-block">
+            <div class="coursework-head">
+              <span class="mono-label">RELEVANT COURSEWORK</span>
+            </div>
+            <div class="coursework-grid">
+              <span class="coursework-item">Data Structures and Algorithms</span>
+              <span class="coursework-item">Object-Oriented Programming</span>
+              <span class="coursework-item">Design and Analysis of Algorithms</span>
+              <span class="coursework-item">Database Management Systems</span>
+              <span class="coursework-item">Operating Systems</span>
+              <span class="coursework-item">Computer Networks</span>
+              <span class="coursework-item">Data Mining and Warehousing</span>
+              <span class="coursework-item">Computer Architecture and Organisation</span>
+              <span class="coursework-item">Python Programming</span>
+              <span class="coursework-item">Web Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Professional <em>Experience</em></h2>
+        </div>
+
+        <div class="timeline">
+          <!-- 01. Incoming Software Engineering Intern -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker marker-featured" aria-hidden="true">01</div>
+            <div class="timeline-card timeline-card-featured">
+              <div class="exp-header">
+                <div class="exp-title-group">
+                  <div class="exp-org-row">
+                    <span class="linkedin-icon-box" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <h3 class="exp-role">Incoming Software Engineering Intern</h3>
+                      <p class="exp-org">LinkedIn</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="exp-badges">
+                  <span class="status-incoming">Incoming</span>
+                  <span class="mono-pill pill-accent">Summer 2027</span>
+                </div>
+              </div>
+              <p class="exp-summary">Selected to join LinkedIn as an Incoming Software Engineering Intern for Summer 2027.</p>
+            </div>
+          </article>
+
+          <!-- 02. LinkedIn CoachIn Mentee -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">02</div>
+            <div class="timeline-card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">LinkedIn CoachIn Mentee</h3>
+                  <p class="exp-org">LinkedIn</p>
+                </div>
+                <span class="mono-pill">February 2026 – June 2026</span>
+              </div>
+              <div class="exp-stack">
+                <span>React.js</span>
+                <span>FastAPI</span>
+                <span>LangGraph</span>
+                <span>SQLite</span>
+                <span>Docker</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Selected among the <strong>top 100 students nationwide</strong> for LinkedIn’s CoachIn engineering mentorship program.</li>
+                <li>Architected <strong>CodeVoir</strong>, an AI-powered career preparation platform, developing LangGraph-based multi-agent workflows for voice-enabled mock interviews with a Monaco editor and multi-language compiler.</li>
+                <li>Built RAG-powered learning and opportunity-matching pipelines, integrating PDF/repository retrieval and automated portal APIs to generate interactive study cards and rank <strong>500+ listings</strong> by skill relevance and eligibility.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 03. Competitive Programming Executive -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">03</div>
+            <div class="timeline-card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Competitive Programming Executive</h3>
+                  <p class="exp-org">Codame, IIIT Bhopal</p>
+                </div>
+                <span class="mono-pill">October 2025 – September 2026</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Created and validated <strong>5+ programming contest problem sets</strong> spanning graphs, dynamic programming, combinatorics, and data structures for university-level competitions.</li>
+                <li>Guided <strong>100+ students</strong> through weekly practice sessions focused on algorithms, coding contests, and efficient problem-solving techniques.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 04. Event Coordinator -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">04</div>
+            <div class="timeline-card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Event Coordinator</h3>
+                  <p class="exp-org">IEEE Computer Society Student Branch Chapter, IIIT Bhopal</p>
+                </div>
+                <span class="mono-pill">October 2024 – October 2025</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Coordinated and delivered <strong>15+ technical events</strong>, workshops, hackathons, seminars, and outreach programs attended by <strong>1,000+ students</strong>.</li>
+                <li>Managed event logistics, sponsorship outreach, stakeholder communication, and team operations to ensure successful execution.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Featured <em>Projects</em></h2>
+        </div>
+
+        <div class="projects-layout">
+          <!-- PROJECT 01 — KAVACH AI (Flagship Featured Card) -->
+          <article class="project-card project-flagship reveal" data-category="agentic">
+            <div class="card-tab" aria-hidden="true"></div>
+            <div class="flagship-grid">
+              <div class="flagship-overview">
+                <div class="project-top">
+                  <span class="project-index">PROJECT 01 · FLAGSHIP</span>
+                  <span class="project-badge">Agentic AI · Multimodal RAG · Enterprise AI</span>
+                </div>
+
+                <h3 class="project-title">KAVACH AI</h3>
+                <p class="project-tagline">Air-Gapped Agentic AI Workbench</p>
+                <p class="project-desc">
+                  An on-premise agentic AI workbench designed to bring intelligent automation to sensitive industrial environments without compromising data confidentiality.
+                </p>
+
+                <div class="flagship-stack">
+                  <span class="mono-label">TECHNOLOGY STACK</span>
+                  <div class="project-tags">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>LangGraph</span>
+                    <span>React</span>
+                    <span>TypeScript</span>
+                    <span>Ollama</span>
+                    <span>Qwen 2.5</span>
+                    <span>ChromaDB</span>
+                    <span>Tesseract OCR</span>
+                    <span>Docker</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flagship-contributions">
+                <span class="mono-label">KEY CONTRIBUTIONS</span>
+                <ul class="project-bullets">
+                  <li>Engineered a 100% air-gapped, multimodal agentic workbench using LangGraph, FastAPI, and locally hosted Qwen 2.5 models, achieving sub-2-second inference latency with zero external data egress.</li>
+                  <li>Developed a multimodal RAG pipeline over 10,000+ pages of SOPs and P&amp;ID diagrams, reaching 94% top-5 retrieval accuracy and 3× faster extraction through ChromaDB and OCR.</li>
+                  <li>Implemented an Orchestrator–Planner–Verifier agentic loop with Docker sandboxing, reducing workflow hallucination rates by 35% across 50+ mission-critical operations.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 — CodeVoir -->
+          <article class="project-card project-ai reveal" data-category="agentic">
+            <div class="card-tab tab-sage" aria-hidden="true"></div>
+            <div class="project-top">
+              <span class="project-index">PROJECT 02</span>
+              <span class="project-badge badge-sage">Multi-Agent AI · RAG · Full-Stack</span>
+            </div>
+
+            <h3 class="project-title">CodeVoir</h3>
+            <p class="project-tagline">AI-Powered Career Preparation Platform</p>
+            <p class="project-desc">
+              An AI-powered career preparation platform that brings interview practice, personalized learning, and opportunity discovery into one place.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Engineered a LangGraph-based multi-agent interview simulator supporting voice-enabled mock interviews, a Monaco code editor, and multi-language code execution across 10+ core domains.</li>
+              <li>Built a RAG-powered learning workspace that retrieves relevant chunks from PDFs and repositories to generate interactive study cards in under 1.5 seconds.</li>
+              <li>Developed an automated opportunities engine integrating external portal APIs and resume matching to rank 500+ listings by skill relevance and eligibility, with a 7-hour synchronization cycle.</li>
+            </ul>
+
+            <div class="project-tags">
+              <span>React.js</span>
+              <span>FastAPI</span>
+              <span>LangGraph</span>
+              <span>SQLite</span>
+              <span>Docker</span>
+              <span>Monaco Editor</span>
+              <span>GPT-4o Mini</span>
+              <span>LiteLLM</span>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 — Booksyy (Book-Inspired Aesthetic Card) -->
+          <article class="project-card project-booksyy reveal" data-category="fullstack">
+            <div class="card-tab tab-gold" aria-hidden="true"></div>
+            <div class="booksyy-bookmark" aria-hidden="true">❦</div>
+            <div class="project-top">
+              <span class="project-index">PROJECT 03 · LITERARY EDITION</span>
+              <span class="project-badge badge-gold">Semantic Search · ML · Full-Stack</span>
+            </div>
+
+            <h3 class="project-title">Booksyy</h3>
+            <p class="project-tagline">Mood-Adaptive Book Recommendation System</p>
+            <p class="project-desc">
+              A personalized book discovery platform that combines semantic similarity and mood-responsive experiences to recommend books based on readers’ interests and historical ratings.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Crafted a semantic recommendation pipeline using SentenceTransformers (all-MiniLM-L6-v2) and cosine similarity to vectorize a 5K+ book catalog, generating personalized suggestions in under 200ms based on historical ratings.</li>
+              <li>Developed a React and FastAPI platform with JWT authentication, six mood-responsive themes, and Google Books API integration with local mock fallbacks, reducing external API timeout errors by 95%.</li>
+              <li>Established a dual-database architecture with automated SQLite failover mirrored to Supabase schemas, maintaining 100% database availability and eliminating local developer setup configuration.</li>
+            </ul>
+
+            <div class="project-tags">
+              <span>React.js</span>
+              <span>FastAPI</span>
+              <span>SQLite</span>
+              <span>Supabase</span>
+              <span>Python</span>
+              <span>SentenceTransformers</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Skills &amp; <em>Technical Toolkit</em></h2>
+        </div>
+
+        <div class="skills-bento">
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="mono-label">01 · PROGRAMMING LANGUAGES</span>
+            </div>
+            <div class="skill-pills">
+              <span>C++</span>
+              <span>Python</span>
+              <span>C</span>
+              <span>SQL</span>
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="mono-label">02 · AI/ML &amp; AGENTIC SYSTEMS</span>
+            </div>
+            <div class="skill-pills">
+              <span>Retrieval-Augmented Generation (RAG)</span>
+              <span>Multi-Agent Systems</span>
+              <span>Agentic AI</span>
+              <span>Large Language Models (LLMs)</span>
+              <span>LangGraph</span>
+              <span>LangChain</span>
+              <span>SentenceTransformers</span>
+              <span>Ollama</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="mono-label">03 · FRAMEWORKS &amp; DEVELOPMENT</span>
+            </div>
+            <div class="skill-pills">
+              <span>React.js</span>
+              <span>Next.js</span>
+              <span>FastAPI</span>
+              <span>Tailwind CSS</span>
+              <span>Docker</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="mono-label">04 · DATABASES &amp; TOOLS</span>
+            </div>
+            <div class="skill-pills">
+              <span>MySQL</span>
+              <span>SQLite</span>
+              <span>PostgreSQL</span>
+              <span>Supabase</span>
+              <span>Git</span>
+              <span>GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="mono-label">05 · LIBRARIES</span>
+            </div>
+            <div class="skill-pills">
+              <span>NumPy</span>
+              <span>Pandas</span>
+              <span>Scikit-learn</span>
+              <span>SentenceTransformers</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="mono-label">06 · CORE COMPUTER SCIENCE</span>
+            </div>
+            <div class="skill-pills">
+              <span>Data Structures and Algorithms</span>
+              <span>Object-Oriented Programming</span>
+              <span>Database Management Systems</span>
+              <span>Operating Systems</span>
+              <span>Computer Networks</span>
+              <span>Design and Analysis of Algorithms</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Competitive Programming Section -->
+    <section class="section section-alt" id="achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Achievements</h2>
+        </div>
+
+        <div class="cp-grid">
+          <a href="https://leetcode.com/u/mridu_20/" target="_blank" rel="noopener noreferrer" class="cp-card reveal">
+            <span class="cp-platform">LEETCODE</span>
+            <span class="cp-rating">1907</span>
+            <span class="cp-rank">Knight · Top 4.5% Globally</span>
+            <span class="cp-link">View profile ↗</span>
+          </a>
+
+          <a href="https://www.codechef.com/users/mridu20" target="_blank" rel="noopener noreferrer" class="cp-card reveal">
+            <span class="cp-platform">CODECHEF</span>
+            <span class="cp-rating">1638</span>
+            <span class="cp-rank">3-Star Coder</span>
+            <span class="cp-link">View profile ↗</span>
+          </a>
+
+          <a href="https://codeforces.com/profile/Mridu_2022" target="_blank" rel="noopener noreferrer" class="cp-card reveal">
+            <span class="cp-platform">CODEFORCES</span>
+            <span class="cp-rating">1295</span>
+            <span class="cp-rank">Pupil</span>
+            <span class="cp-link">View profile ↗</span>
+          </a>
+
+          <div class="cp-card cp-card-static reveal">
+            <span class="cp-platform">PROBLEM SOLVING</span>
+            <span class="cp-rating">600+</span>
+            <span class="cp-rank">Algorithmic Challenges Solved</span>
+            <span class="cp-sub">Mathematical Optimization · Graph Theory · Algorithmic Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="honors-subhead reveal">
+          <span class="mono-label">ADDITIONAL RECOGNITION</span>
+        </div>
+
+        <div class="honors-grid">
+          <div class="honor-card reveal">
+            <div class="honor-top-row">
+              <span class="honor-badge">HACKATHON · 2024 &amp; 2026</span>
+            </div>
+            <h3>2× First Runner-Up — Smart India Hackathon</h3>
+            <p class="honor-issuer">SIH Internal Round</p>
+            <p>Secured First Runner-Up position twice in the Smart India Hackathon Internal Round across the 2024 and 2026 editions.</p>
+          </div>
+
+          <div class="honor-card reveal">
+            <div class="honor-top-row">
+              <span class="honor-badge">MENTORSHIP · 2026</span>
+            </div>
+            <h3>LinkedIn CoachIn ’26 Mentee</h3>
+            <p class="honor-issuer">LinkedIn</p>
+            <p>Selected for LinkedIn’s engineering mentorship program.</p>
+          </div>
+
+          <div class="honor-card reveal">
+            <div class="honor-top-row">
+              <span class="honor-badge">CERTIFICATION</span>
+            </div>
+            <h3>Docker Fundamentals Certification</h3>
+            <p class="honor-issuer">LinkedIn Learning by Docker</p>
+            <p>Completed the Docker Fundamentals certification, strengthening knowledge of containerization and Docker-based development workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container contact-wrap reveal">
+        <h2 class="contact-title">Get in <em>touch</em></h2>
+        <p class="contact-subtitle">
+          Open to internships, collaborations, and interesting projects.
+        </p>
+
+        <div class="contact-cta">
+          <button class="btn btn-primary" id="send-message-btn" type="button">Send a message</button>
+        </div>
+
+        <div class="contact-cards">
+          <div class="contact-card">
+            <span class="mono-label">EMAIL</span>
+            <a href="mailto:mriduixb7454@gmail.com" class="contact-value">mriduixb7454@gmail.com</a>
+            <button class="copy-btn" type="button" data-copy="mriduixb7454@gmail.com">Copy email</button>
+          </div>
+
+          <div class="contact-card">
+            <span class="mono-label">PHONE</span>
+            <a href="tel:+918081482119" class="contact-value">+91 8081482119</a>
+            <button class="copy-btn" type="button" data-copy="+91 8081482119">Copy phone number</button>
+          </div>
+        </div>
+
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/mridu-96119a328/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/Mridu20" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://leetcode.com/u/mridu_20/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+          <a href="https://codeforces.com/profile/Mridu_2022" target="_blank" rel="noopener noreferrer">Codeforces ↗</a>
+          <a href="https://www.codechef.com/users/mridu20" target="_blank" rel="noopener noreferrer">CodeChef ↗</a>
+        </div>
+
+        <p class="closing-line">Always curious. Always building. Always learning.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Mridu · IIIT Bhopal · B.Tech CSE (AI)</span>
+      <a href="#hero" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="message-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="mono-label">TO · mriduixb7454@gmail.com</span>
+          <h3 class="modal-title" id="modal-title">Send a <em>message</em></h3>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close message dialog">×</button>
+      </div>
+
+      <form class="modal-form" id="message-form">
+        <div class="form-row">
+          <label for="msg-name">Your Name</label>
+          <input id="msg-name" type="text" placeholder="Jane Doe" autocomplete="name" />
+        </div>
+
+        <div class="form-row">
+          <label for="msg-subject">Subject</label>
+          <input id="msg-subject" type="text" placeholder="Internship, collaboration, or project idea" required />
+        </div>
+
+        <div class="form-row">
+          <label for="msg-body">Message</label>
+          <textarea id="msg-body" rows="4" placeholder="Hi Mridu, I’d love to connect regarding..." required></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-primary" type="submit">Send via Gmail</button>
+          <button class="btn btn-secondary" id="send-mailto-btn" type="button">Open Mail App</button>
+          <button class="copy-btn" type="button" data-copy="mriduixb7454@gmail.com">Copy email</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
